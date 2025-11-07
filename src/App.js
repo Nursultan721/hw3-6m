@@ -5,6 +5,7 @@ function App() {
   return (
     <div>
        <Num />
+       <br/>
     <Btn />
     </div>
   );
